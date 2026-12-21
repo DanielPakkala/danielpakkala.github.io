@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="DanielPakkala.com">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 74" width="420" height="74" role="img" aria-label="DanielPakkala.com">
   <!-- Outer navy badge -->
-  <rect x="0" y="0" width="360" height="64" fill="#001B44"/>
-  <!-- Left white square housing the H-pattern shifter icon -->
-  <rect x="3" y="3" width="60" height="58" fill="#FFFFFF"/>
-  <!-- H-pattern gear shifter mark -->
-  <g fill="none" stroke="#001B44" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter">
-    <rect x="11" y="13" width="44" height="38"/>
-    <line x1="21" y1="21" x2="21" y2="43"/>
-    <line x1="33" y1="21" x2="33" y2="43"/>
-    <line x1="45" y1="21" x2="45" y2="43"/>
-    <line x1="21" y1="32" x2="45" y2="32"/>
-    <line x1="45" y1="32" x2="50" y2="43"/>
+  <rect x="0" y="0" width="420" height="74" fill="#001B44"/>
+  <!-- Left white panel housing the shift pattern -->
+  <rect x="3" y="3" width="76" height="68" fill="#FFFFFF"/>
+  <!-- Clean 4-column gear shift gate (matching original logo) -->
+  <g fill="none" stroke="#001B44" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="13" y="16" width="56" height="42" rx="1"/>
+    <line x1="24.5" y1="24.5" x2="24.5" y2="49.5"/>
+    <line x1="35.5" y1="24.5" x2="35.5" y2="49.5"/>
+    <line x1="46.5" y1="24.5" x2="46.5" y2="49.5"/>
+    <line x1="57.5" y1="37" x2="57.5" y2="49.5"/>
+    <line x1="24.5" y1="37" x2="57.5" y2="37"/>
   </g>
-  <!-- Wordmark -->
-  <text x="80" y="40" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25.5" font-weight="700" letter-spacing="-0.3">DanielPakkala.com</text>
+  <!-- Centered wordmark -->
+  <text x="249.5" y="47" fill="#FFFFFF" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="0.2">DanielPakkala.com</text>
 </svg>
