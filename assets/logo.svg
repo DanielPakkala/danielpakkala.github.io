@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="DanielPakkala.com">
+  <!-- Outer navy badge -->
+  <rect x="0" y="0" width="360" height="64" fill="#001B44"/>
+  <!-- Left white square housing the H-pattern shifter icon -->
+  <rect x="3" y="3" width="60" height="58" fill="#FFFFFF"/>
+  <!-- H-pattern gear shifter mark -->
+  <g fill="none" stroke="#001B44" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="11" y="13" width="44" height="38"/>
+    <line x1="21" y1="21" x2="21" y2="43"/>
+    <line x1="33" y1="21" x2="33" y2="43"/>
+    <line x1="45" y1="21" x2="45" y2="43"/>
+    <line x1="21" y1="32" x2="45" y2="32"/>
+    <line x1="45" y1="32" x2="50" y2="43"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="80" y="40" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25.5" font-weight="700" letter-spacing="-0.3">DanielPakkala.com</text>
+</svg>
