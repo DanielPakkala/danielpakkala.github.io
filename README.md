@@ -9,7 +9,8 @@ A standalone HTML/CSS/JS copy of Daniel Pakkala's Mechanical Engineering portfol
 - `latex.html` — Differential Equations LaTeX document (6 pages with click-to-zoom lightbox)
 - `bee-gate.html` — BeeGate automated beehive entrance valve (CAD renders, engineering drawings, prototype & automation)
 - `window-shade.html` — Window Shade CAD assembly rendering and isometric engineering drawing
-- `photography.html` — Photography portfolio section (built to match `photosbydan`)
+- `photography.html` — Photos by Dan full-screen seaside welcome page
+- `photos/` — Dedicated Photos by Dan sub-pages (`portfolio.html`, `about.html`, `contact.html`)
 - `contact.html` — Contact page with email, LinkedIn, and location
 - `css/styles.css` — Shared styling and responsive layout
 - `js/main.js` — Mobile menu drawer, gallery filters, and image lightbox

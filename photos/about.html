@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Photos by Dan</title>
+  <meta name="description" content="About Daniel Pakkala — photographer behind Photos by Dan.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="photos-theme">
+  <header class="photos-header">
+    <div class="container photos-header-inner">
+      <div class="photos-brand-group">
+        <a class="photos-badge" href="../photography.html" aria-label="Photos by Dan Home">
+          <span>Photos</span>
+          Bydan
+        </a>
+        <a class="photos-back-link" href="../index.html">&larr; Engineering Site</a>
+      </div>
+      <nav class="photos-nav" aria-label="Photography navigation">
+        <a href="../photography.html">Welcome</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a class="active" href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-open aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a class="photos-badge" href="../photography.html">
+        <span>Photos</span>
+        Bydan
+      </a>
+      <button type="button" class="drawer-close" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile photography navigation">
+      <a href="../photography.html">Welcome</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a class="active" href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="drawer-cta" href="../index.html">&larr; Engineering Site</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="photos-about" style="border-top: none; min-height: calc(100vh - 180px);">
+      <div class="container">
+        <div class="about-split">
+          <figure class="about-portrait">
+            <img src="../assets/hero-portrait.jpg" alt="Daniel Pakkala smiling outdoors with his Sony camera strap">
+          </figure>
+          <div class="about-card">
+            <h1 style="font-family: 'Raleway', sans-serif; font-size: 1.85rem; font-weight: 700; letter-spacing: 0.08em; color: #2c2c2b; margin: 0 0 16px;">ABOUT ME</h1>
+            <p>I'm Daniel Pakkala! I'm passionate about capturing moments. My journey in photography began as a hobby, and since then, it has evolved into a commitment to provide high-quality portraits, dynamic event photography, and unique visuals for small businesses, all of which both you and I can be proud of! I love being able to tell a story with an image, and that's why I incorporate a wide perspective and a characteristic background into my photos as much as possible. My goal is to make the people in front of the lens feel natural, and through that, we will create art without all of the anxiety.</p>
+          </div>
+        </div>
+
+        <div class="about-ovals">
+          <figure class="oval-frame">
+            <img src="../assets/photos/daniel-camera.jpg" alt="Daniel Pakkala taking a photo with his camera">
+          </figure>
+          <figure class="oval-frame">
+            <img src="../assets/photos/daniel-waterfall.jpg" alt="Daniel Pakkala standing in front of a waterfall and bridge">
+          </figure>
+          <figure class="oval-frame">
+            <img src="../assets/photos/daniel-foliage.jpg" alt="Daniel Pakkala outdoors holding his camera">
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="photos-footer">
+    <div class="container">
+      <p>&copy; 2026 by Daniel Pakkala. All rights reserved.</p>
+      <p><a href="../photography.html">Welcome</a> &middot; <a href="portfolio.html">Portfolio</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="../index.html">Engineering Site</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
