@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeeGate | Mechanical Engineering Website</title>
+  <meta name="description" content="BeeGate — Design and development of an automated beehive entrance valve by Daniel Pakkala and team at Gordon College (ENG 371, Fall 2026).">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="portfolio.html">Portfolio Page</a>
+        <a class="nav-link" href="photography.html">Photography</a>
+        <a class="nav-cta" href="contact.html">Let's Connect</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-open aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <button type="button" class="drawer-close" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="portfolio.html">Portfolio Page</a>
+      <a href="photography.html">Photography</a>
+      <a class="drawer-cta" href="contact.html">Let's Connect</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="project-hero">
+      <div class="container">
+        <a class="breadcrumb" href="portfolio.html">&larr; Back to My Work</a>
+        <div class="case-hero-grid">
+          <div>
+            <p class="project-meta">Project 02 &bull; Engineering Design (ENG 371) &bull; Fall 2026</p>
+            <h1 class="page-title">BeeGate</h1>
+            <p class="page-subtitle">Design and development of an automated beehive entrance valve that replaces a high-force manual PVC ball valve with a PETG housing, flexible silicone-ended rotary gate, 4:1 geared stepper drive, and Wi-Fi temperature control.</p>
+            <div class="case-meta-grid">
+              <span><strong>Team:</strong> Anthony Barren, Joshua Bruno, Dorian Florestal, Daniel Pakkala, Rachel Runge</span>
+              <span><strong>Client:</strong> Dr. Craig Story</span>
+              <span><strong>Instructor:</strong> Dr. Yi Yang</span>
+              <span><strong>Tools:</strong> Autodesk Fusion, Onshape, Bambu Lab 3D Printers, ESP32</span>
+            </div>
+          </div>
+          <figure class="case-hero-img">
+            <button type="button" data-lightbox="assets/bee-gate/hero-render.jpg" data-caption="BeeGate — Final CAD render mounted at the beehive entrance">
+              <img src="assets/bee-gate/hero-render.jpg" alt="BeeGate automated beehive entrance valve 3D CAD render">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Background & Objectives -->
+    <section class="case-section">
+      <div class="container">
+        <p class="case-section-num">01 / Background &amp; Objectives</p>
+        <h2 class="case-section-title">Replacing a difficult manual entrance valve</h2>
+        <p class="case-lead">The project was proposed for Dr. Craig Story's third-floor beehive at Gordon College. The existing manual PVC ball valve required significant hand force and frequent monitoring during cold weather to keep bees safely inside the hive.</p>
+
+        <div class="case-three-col">
+          <div class="info-card">
+            <h3>Protect Bee Passage</h3>
+            <p>Automatically restrict the entrance during unfavorable outdoor temperatures to keep cold air out of the hive and protect the colony.</p>
+          </div>
+          <div class="info-card">
+            <h3>Reduce Manual Effort</h3>
+            <p>Replace difficult hand operation with a geared motor-driven mechanism governed by live outdoor weather data.</p>
+          </div>
+          <div class="info-card">
+            <h3>Fit &amp; Finish</h3>
+            <p>Fit the existing PVC entrance cleanly, remain easy to install and maintain, and look like a finished product.</p>
+          </div>
+        </div>
+
+        <figure class="doc-card featured-project-shot photo-contain" style="margin-top: 28px; margin-bottom: 0;">
+          <button type="button" data-lightbox="assets/bee-gate/original-valve.jpg" data-caption="Original manual PVC ball valve on the beehive entrance">
+            <img src="assets/bee-gate/original-valve.jpg" alt="Original manual blue-handled PVC ball valve before BeeGate">
+          </button>
+          <figcaption>Original manual PVC ball valve <span>Click to zoom</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 / Concept Development -->
+    <section class="case-section alt">
+      <div class="container">
+        <p class="case-section-num">02 / Concept Development</p>
+        <h2 class="case-section-title">Three concepts, one final design</h2>
+        <p class="case-lead">We rejected designs that added pressure-system complexity or risked high motor loads from sticky bee propolis.</p>
+
+        <div class="case-three-col">
+          <div class="info-card muted">
+            <h3>01 &bull; Inflatable Bladder</h3>
+            <p>Rejected due to risk of rupture and pressure loss. Temperature swings and a continuous pump requirement added unnecessary complexity.</p>
+          </div>
+          <div class="info-card muted">
+            <h3>02 &bull; Butterfly Valve</h3>
+            <p>Rejected because sticky propolis produced by bees could bind a rigid disc and place excessive strain on the motor.</p>
+          </div>
+          <div class="info-card accent">
+            <span class="badge-selected">Selected</span>
+            <h3>03 &bull; Modified Rotary Valve</h3>
+            <p>Flexible cast silicone ends bend to conform inside the cylindrical housing, reducing binding from propolis and lowering loads on printed parts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Mechanical Design -->
+    <section class="case-section">
+      <div class="container">
+        <p class="case-section-num">03 / Mechanical Design</p>
+        <h2 class="case-section-title">Flexible rotary gate &amp; passive retaining shims</h2>
+        <p class="case-lead">The gate pairs a rigid PETG center (tougher than PLA and ductile down to &minus;20&deg;C) with cast silicone flaps. During closure, the motor pushes the flexible rubber ends past internal retaining shims; once released, the rubber settles against the retaining surfaces so the motor can be de-energized while resisting bees pushing it open.</p>
+
+        <div class="case-three-col">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/rotary-gate.jpg" data-caption="Assembled rotary gate with rigid PETG center and flexible silicone flaps">
+              <img src="assets/bee-gate/rotary-gate.jpg" alt="Assembled BeeGate rotary gate prototype" loading="lazy">
+            </button>
+            <figcaption>Assembled rotary gate <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/silicone-flap.jpg" data-caption="Cast flexible silicone flap">
+              <img src="assets/bee-gate/silicone-flap.jpg" alt="Flexible silicone flap held by hand" loading="lazy">
+            </button>
+            <figcaption>Flexible silicone flap <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/exploded-cad.jpg" data-caption="Exploded CAD model of the rotary gate assembly">
+              <img src="assets/bee-gate/exploded-cad.jpg" alt="Exploded CAD assembly of rotary gate" loading="lazy">
+            </button>
+            <figcaption>Exploded CAD model <span>Zoom</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="case-two-col" style="margin-top: 24px;">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/gate-open.jpg" data-caption="Open position — passage clearly visible through cylindrical housing">
+              <img src="assets/bee-gate/gate-open.jpg" alt="BeeGate prototype in open position" loading="lazy">
+            </button>
+            <figcaption>Open position &mdash; passage visible <span>Click to zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/gate-closed.jpg" data-caption="Closed position — flexible silicone seals against cylindrical passage">
+              <img src="assets/bee-gate/gate-closed.jpg" alt="BeeGate prototype in closed position" loading="lazy">
+            </button>
+            <figcaption>Closed position &mdash; passage sealed <span>Click to zoom</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="case-two-col" style="margin-top: 24px;">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/shim-prototype.jpg" data-caption="Prototype retaining shim inside black housing">
+              <img src="assets/bee-gate/shim-prototype.jpg" alt="Prototype 3D-printed retaining shim" loading="lazy">
+            </button>
+            <figcaption>Prototype retaining shim <span>Click to zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/shim-final.jpg" data-caption="Final integrated internal retaining feature in white PETG housing">
+              <img src="assets/bee-gate/shim-final.jpg" alt="Final internal retaining feature in PETG housing" loading="lazy">
+            </button>
+            <figcaption>Final internal retaining feature <span>Click to zoom</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Gear Reduction & Dimensions -->
+    <section class="case-section alt">
+      <div class="container">
+        <p class="case-section-num">04 / Engineering Analysis</p>
+        <h2 class="case-section-title">Gear reduction &amp; key dimensions</h2>
+        <p class="case-lead">A 10-tooth driving spur gear mounted on the stepper motor drives a 40-tooth gear on the valve shaft, increasing available torque to overcome rubber deformation and friction.</p>
+
+        <div class="case-two-col">
+          <div class="specs-table-wrap">
+            <table class="specs-table">
+              <thead>
+                <tr>
+                  <th>Design Parameter</th>
+                  <th>Value</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Housing inner / outer diameter</td>
+                  <td>3.00 / 3.35 in</td>
+                </tr>
+                <tr>
+                  <td>Housing wall thickness</td>
+                  <td>0.175 in</td>
+                </tr>
+                <tr>
+                  <td>Housing length</td>
+                  <td>5.000 in</td>
+                </tr>
+                <tr>
+                  <td>Existing PVC outer / inner diameter</td>
+                  <td>1.905 / 1.585 in</td>
+                </tr>
+                <tr>
+                  <td>10-tooth driving gear (OD / root)</td>
+                  <td>0.720 / 0.460 in</td>
+                </tr>
+                <tr>
+                  <td>40-tooth driven gear (OD / root)</td>
+                  <td>2.50 / 2.252 in</td>
+                </tr>
+                <tr>
+                  <td>Motor rotation &mdash; closing</td>
+                  <td>~1.05 rev</td>
+                </tr>
+                <tr>
+                  <td>Motor rotation &mdash; opening (team figure)</td>
+                  <td>0.97 rev</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 18px;">
+            <div class="ratio-callout">
+              <span class="ratio-label">Spur Gear Reduction</span>
+              <span class="ratio-big">4:1 Ratio</span>
+              <p>Up to 4&times; ideal motor torque at &frac14; output speed (10T driving &rarr; 40T driven). Extra closing travel passes the retaining shims before the driver disables.</p>
+            </div>
+            <div class="info-card">
+              <h3>Why PETG?</h3>
+              <p>PETG offers higher toughness than PLA and stays ductile down to &minus;20&deg;C, making it well-suited for cold-weather outdoor loading without brittle fracture.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Engineering Drawings -->
+    <section class="case-section">
+      <div class="container">
+        <p class="case-section-num">05 / Engineering Drawings</p>
+        <h2 class="case-section-title">CAD documentation &amp; part drawings</h2>
+        <p class="case-lead">All valve plate, housing, and gearbox drawings below were created by Daniel Pakkala (dated 12/14/2026), alongside teammate Anthony Barren's spur gear drawings. Click any sheet to zoom in and inspect dimensions.</p>
+
+        <div class="drawing-grid">
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/plate-assembly.png" data-caption="PlateAssembly — Sheet 2/2 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/plate-assembly.png" alt="PlateAssembly engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>PlateAssembly (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/center-plate.png" data-caption="CenterPlateV3 — Sheet 1/1 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/center-plate.png" alt="CenterPlateV3 engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>CenterPlateV3 (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/lower-plate.png" data-caption="LowerPlateV3 — Sheet 1/1 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/lower-plate.png" alt="LowerPlateV3 engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>LowerPlateV3 (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/upper-plate.png" data-caption="UpperPlateV3 — Sheet 1/1 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/upper-plate.png" alt="UpperPlateV3 engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>UpperPlateV3 (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/bee-hugger-tube.png" data-caption="Bee hugger tube — Sheet 1/2 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/bee-hugger-tube.png" alt="Bee hugger tube engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>Bee hugger tube (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/tube-parts.png" data-caption="Part 1 and Part 2 — Sheet 2/2 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/tube-parts.png" alt="Tube Part 1 and Part 2 engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>Part 1 and Part 2 (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/gearbox-casing.png" data-caption="Gearbox casing — Sheet 1/1 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/gearbox-casing.png" alt="Gearbox casing engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>Gearbox casing (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/gearbox-cover.png" data-caption="cover for gearbox — Sheet 1/1 (Created by Daniel Pakkala)">
+              <img src="assets/bee-gate/drawings/gearbox-cover.png" alt="Gearbox cover engineering drawing by Daniel Pakkala" loading="lazy">
+            </button>
+            <figcaption>Gearbox cover (Daniel Pakkala) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/spur-gear-10t.png" data-caption="Spur Gear 10 teeth — DP 16.7, 20° Pressure Angle (Anthony Barren)">
+              <img src="assets/bee-gate/drawings/spur-gear-10t.png" alt="10-tooth spur gear engineering drawing" loading="lazy">
+            </button>
+            <figcaption>Spur Gear 10T (Anthony Barren) <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card drawing-fit">
+            <button type="button" data-lightbox="assets/bee-gate/drawings/spur-gear-40t.png" data-caption="Spur Gear 40 teeth — DP 16.7, 20° Pressure Angle (Anthony Barren)">
+              <img src="assets/bee-gate/drawings/spur-gear-40t.png" alt="40-tooth spur gear engineering drawing" loading="lazy">
+            </button>
+            <figcaption>Spur Gear 40T (Anthony Barren) <span>Zoom</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Manufacturing & Assembly -->
+    <section class="case-section alt">
+      <div class="container">
+        <p class="case-section-num">06 / Manufacturing &amp; Assembly</p>
+        <h2 class="case-section-title">From prototypes to PETG &amp; cast silicone</h2>
+        <p class="case-lead">Early iterations were printed in PLA on Bambu Lab 3D printers before switching to PETG for structural parts exposed to cold conditions. Silicone molds were designed in Onshape; all other components were modeled in Autodesk Fusion.</p>
+
+        <div class="case-two-col">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/silicone-mold.jpg" data-caption="Onshape CAD model of the two-part mold for casting the silicone edge flaps">
+              <img src="assets/bee-gate/silicone-mold.jpg" alt="CAD render of silicone flap casting mold" loading="lazy">
+            </button>
+            <figcaption>Silicone edge mold (Onshape) <span>Click to zoom</span></figcaption>
+          </figure>
+          <div style="display: flex; flex-direction: column; gap: 18px;">
+            <div class="info-card">
+              <h3>Material Selection</h3>
+              <ul>
+                <li><strong>PLA</strong> for rapid fit-check prototypes</li>
+                <li><strong>PETG</strong> for final load-bearing components and cold ductility</li>
+                <li><strong>Cast silicone</strong> for flexible propolis-resistant sealing flaps</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h3>Hardware &amp; Fastening</h3>
+              <ul>
+                <li>Standard <strong>M3</strong> &amp; <strong>M4</strong> machine screws throughout</li>
+                <li><strong>Brass heat-set threaded inserts</strong> for serviceable plastic joints</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Valve Assembly</h3>
+            <p>Clamp cast silicone flaps between plate covers with six screws.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Housing</h3>
+            <p>Insert the gate into the tube slot, align hinges, and secure with M4 screws.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Motor</h3>
+            <p>Attach the 10-tooth gear to the NEMA 17 shaft and fasten with four M3 screws.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Case</h3>
+            <p>Mount the gearbox casing onto brass heat-set inserts using M3 screws.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Electronics & Automation -->
+    <section class="case-section">
+      <div class="container">
+        <p class="case-section-num">07 / Electronics &amp; Automation</p>
+        <h2 class="case-section-title">ESP32 control &amp; temperature hysteresis</h2>
+        <p class="case-lead">A 120&nbsp;V&nbsp;AC &rarr; 12&nbsp;V&nbsp;DC wall adapter powers the TMC2209 stepper driver directly, while an LM2596 buck converter steps voltage down to 5&nbsp;V for the ESP32. A 100&nbsp;&mu;F capacitor and common ground stabilize the circuit.</p>
+
+        <div class="logic-strip">
+          <div class="logic-card">
+            <div class="logic-temp">Below 55&deg;F</div>
+            <div class="logic-action">CLOSE</div>
+            <p>Restrict bee passage to shield the hive from cold outdoor air.</p>
+          </div>
+          <div class="logic-card hold">
+            <div class="logic-temp">55&deg;F &ndash; 62&deg;F</div>
+            <div class="logic-action">HOLD</div>
+            <p>Maintain previous position (7&deg;F hysteresis gap prevents oscillation).</p>
+          </div>
+          <div class="logic-card open">
+            <div class="logic-temp">Above 62&deg;F</div>
+            <div class="logic-action">OPEN</div>
+            <p>Allow unrestricted bee passage during warm weather.</p>
+          </div>
+        </div>
+        <p class="case-lead" style="font-size: 0.96rem; color: var(--slate); margin-bottom: 24px;">The ESP32 polls outdoor temperature from Open-Meteo over Wi-Fi every two minutes (retrying after 30&nbsp;seconds on failure) and drives the TMC2209 using three digital signals: <strong>GPIO&nbsp;25</strong> (Enable), <strong>GPIO&nbsp;26</strong> (Step), and <strong>GPIO&nbsp;27</strong> (Direction).</p>
+
+        <div class="case-three-col">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/motor-compartment.jpg" data-caption="NEMA 17 stepper motor and 40T/10T gear compartment">
+              <img src="assets/bee-gate/motor-compartment.jpg" alt="Stepper motor and gear compartment inside BeeGate housing" loading="lazy">
+            </button>
+            <figcaption>Motor &amp; gear compartment <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/electronics-enclosure.jpg" data-caption="Compact electronics enclosure with ESP32, TMC2209, and LM2596">
+              <img src="assets/bee-gate/electronics-enclosure.jpg" alt="BeeGate electronics enclosure wiring" loading="lazy">
+            </button>
+            <figcaption>Electronics enclosure <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/circuit-sketch.jpg" data-caption="Team circuit diagram sketch (12V adapter, LM2596, TMC2209, ESP32)">
+              <img src="assets/bee-gate/circuit-sketch.jpg" alt="Hand-drawn circuit diagram connecting ESP32 to TMC2209 driver" loading="lazy">
+            </button>
+            <figcaption>Team circuit sketch <span>Zoom</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / Validation & Future Development -->
+    <section class="case-section alt" style="border-bottom: none;">
+      <div class="container">
+        <p class="case-section-num">08 / Testing &amp; Future Development</p>
+        <h2 class="case-section-title">Installed prototype &amp; next steps</h2>
+        <p class="case-lead">The assembled prototype has been fitted onto the existing beehive PVC entrance and returns to its original open position. Next validation steps include repeated-cycle testing, propolis resistance, and long-term operation with a live colony, plus connecting the local remote-control web interface directly to the valve.</p>
+
+        <div class="case-three-col">
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/installed-prototype.jpg" data-caption="Installed BeeGate prototype mounted at the beehive PVC entrance">
+              <img src="assets/bee-gate/installed-prototype.jpg" alt="Installed BeeGate prototype connected to beehive PVC entrance" loading="lazy">
+            </button>
+            <figcaption>Installed prototype <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/installed-top.jpg" data-caption="Top-down view of the assembled BeeGate housing on the hive">
+              <img src="assets/bee-gate/installed-top.jpg" alt="Top view of BeeGate housing fitted to PVC entrance" loading="lazy">
+            </button>
+            <figcaption>Assembled fit on hive <span>Zoom</span></figcaption>
+          </figure>
+          <figure class="doc-card photo-contain">
+            <button type="button" data-lightbox="assets/bee-gate/dashboard-demo.jpg" data-caption="Local remote-control dashboard prototype (simulation mode)">
+              <img src="assets/bee-gate/dashboard-demo.jpg" alt="Local web dashboard prototype for monitoring BeeGate" loading="lazy">
+            </button>
+            <figcaption>Web dashboard prototype (demo) <span>Zoom</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="project-nav" aria-label="Project pagination">
+        <a href="resume.html">&larr; Previous: Portfolio</a>
+        <a href="window-shade.html">Next: Window Shade &rarr;</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="DanielPakkala.com Home">
+          <img class="footer-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+        </a>
+        <p class="footer-copy">&copy; 2026 by Daniel Pakkala. All rights reserved.</p>
+      </div>
+      <div class="social-links" aria-label="Social media">
+        <a href="https://www.facebook.com/daniel.pakkala.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/danpakkala/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/Daniel87622715" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/daniel-pakkala-071b14408/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

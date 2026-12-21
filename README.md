@@ -7,7 +7,8 @@ A standalone HTML/CSS/JS copy of Daniel Pakkala's Mechanical Engineering portfol
 - `portfolio.html` — Portfolio overview (3 project cards)
 - `resume.html` — Updated resume (phone and school email redacted for public privacy; printable)
 - `latex.html` — Differential Equations LaTeX document (6 pages with click-to-zoom lightbox)
-- `web-design.html` — Python image collage and database template Before/After
+- `bee-gate.html` — BeeGate automated beehive entrance valve (CAD renders, engineering drawings, prototype & automation)
+- `window-shade.html` — Window Shade CAD assembly rendering and engineering drawing (PDF viewer + download)
 - `photography.html` — Photography portfolio section (built to match `photosbydan`)
 - `contact.html` — Contact page with email, LinkedIn, and location
 - `css/styles.css` — Shared styling and responsive layout

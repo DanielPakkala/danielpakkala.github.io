@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Design | Mechanical Engineering Website</title>
-  <meta name="description" content="Web design projects showcasing UI, layout, and Python database templating by Daniel Pakkala.">
+  <title>Window Shade | Mechanical Engineering Website</title>
+  <meta name="description" content="Window Shade — CAD rendering and engineering drawing (Configuration 1, Sheet 1/11) by Daniel Pakkala.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,48 +54,77 @@
   </div>
 
   <main>
+    <!-- Hero -->
     <section class="project-hero">
       <div class="container">
         <a class="breadcrumb" href="portfolio.html">&larr; Back to My Work</a>
-        <p class="project-meta">Project 03</p>
-        <h1 class="page-title">Web Design</h1>
-        <p class="page-subtitle">A selection of web design projects showcasing user interface, layout, and directory functions. The bottom shows a before and after of a template using python connected to a database.</p>
+        <div class="case-hero-grid">
+          <div>
+            <p class="project-meta">Project 03 &bull; CAD Assembly &amp; Drawing</p>
+            <h1 class="page-title">Window Shade</h1>
+            <p class="page-subtitle">CAD rendering and isometric engineering drawing (Configuration&nbsp;1, Sheet&nbsp;1/11) of a custom sliding/hinged window shade assembly featuring a slotted track, pivoting panels, and rounded end cap.</p>
+            <div class="case-meta-grid">
+              <span><strong>Created by:</strong> Daniel Pakkala</span>
+              <span><strong>Drawing:</strong> Configuration 1 (Sheet 1/11)</span>
+              <span><strong>Date:</strong> 12/21/2026</span>
+            </div>
+          </div>
+          <figure class="case-hero-img render-light">
+            <button type="button" data-lightbox="assets/window-shade/hero-render.png" data-caption="Window Shade — 3D CAD rendering">
+              <img src="assets/window-shade/hero-render.png" alt="3D CAD rendering of Daniel Pakkala's window shade assembly">
+            </button>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="project-content">
+    <!-- 01 / CAD Rendering -->
+    <section class="case-section">
       <div class="container">
-        <figure class="doc-card featured-project-shot">
-          <button type="button" data-lightbox="assets/web-design/collage.jpg" data-caption="Collage of Image3.jpg — Python image-collage web page">
-            <img src="assets/web-design/collage.jpg" alt="Collage of Image3.jpg Python web page">
+        <p class="case-section-num">01 / CAD Rendering</p>
+        <h2 class="case-section-title">Assembly visualization</h2>
+        <p class="case-lead">Isometric render showcasing the outer frame profile, rounded end geometry, hinged center sections, and slotted actuator pin. Click the image to inspect it at full size.</p>
+
+        <figure class="doc-card featured-project-shot render-light" style="max-width: 960px; margin-bottom: 0;">
+          <button type="button" data-lightbox="assets/window-shade/hero-render.png" data-caption="Window Shade — Isometric CAD rendering">
+            <img src="assets/window-shade/hero-render.png" alt="Window shade assembly CAD rendering">
           </button>
-          <figcaption>Collage of Image3.jpg <span>Click to zoom</span></figcaption>
+          <figcaption>Window Shade &mdash; Configuration 1 render <span>Click to zoom</span></figcaption>
         </figure>
+      </div>
+    </section>
 
-        <h2 class="sub-heading">Database Template: Before &amp; After</h2>
-        <p class="sub-desc">Comparison of the raw HTML template with placeholder tags alongside the generated Massachusetts page populated via Python from a database.</p>
+    <!-- 02 / Engineering Drawing -->
+    <section class="case-section alt" style="border-bottom: none;">
+      <div class="container">
+        <p class="case-section-num">02 / Engineering Drawing</p>
+        <h2 class="case-section-title">Isometric drawing &mdash; Configuration 1 (Sheet 1/11)</h2>
+        <p class="case-lead">Hidden-line isometric view showing internal ribs, fasteners, hinge knuckles, and track clearance. Use the viewer below or open the full PDF directly.</p>
 
-        <div class="doc-grid">
-          <figure class="doc-card">
-            <button type="button" data-lightbox="assets/web-design/before.jpg" data-caption="Before — Raw HTML template with placeholder tags">
-              <img src="assets/web-design/before.jpg" alt="Before: raw HTML template with placeholder tags">
-            </button>
-            <figcaption>Before <span>Click to zoom</span></figcaption>
-          </figure>
-          <figure class="doc-card">
-            <button type="button" data-lightbox="assets/web-design/after.jpg" data-caption="After — Generated Massachusetts page populated via Python">
-              <img src="assets/web-design/after.jpg" alt="After: populated Massachusetts page generated from database">
-            </button>
-            <figcaption>After <span>Click to zoom</span></figcaption>
-          </figure>
+        <div class="pdf-toolbar">
+          <a class="btn-solid" href="assets/window-shade/window-shade-drawing.pdf" target="_blank" rel="noopener noreferrer">
+            Open Full Drawing PDF &nearr;
+          </a>
+          <a class="btn-outline" href="assets/window-shade/window-shade-drawing.pdf" download="Window_Shade_Configuration_1.pdf">
+            Download PDF
+          </a>
+        </div>
+
+        <div class="pdf-embed-wrap">
+          <iframe
+            class="pdf-embed-frame"
+            src="assets/window-shade/window-shade-drawing.pdf#view=FitH"
+            title="Window Shade Engineering Drawing — Configuration 1, Sheet 1/11">
+          </iframe>
+          <p class="pdf-fallback-note">If the embedded PDF doesn't preview on your mobile browser, use <strong>Open Full Drawing PDF</strong> above.</p>
         </div>
       </div>
     </section>
 
     <div class="container">
       <nav class="project-nav" aria-label="Project pagination">
-        <a href="latex.html">&larr; Previous: LaTeX</a>
-        <span class="spacer"></span>
+        <a href="bee-gate.html">&larr; Previous: BeeGate</a>
+        <a href="latex.html">Next: LaTeX &rarr;</a>
       </nav>
     </div>
   </main>
