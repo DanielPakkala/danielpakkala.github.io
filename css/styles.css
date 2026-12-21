@@ -2716,3 +2716,13 @@ body.photos-theme {
     grid-template-columns: 1fr;
   }
 }
+
+/* Seamless wave transition into Photography teaser */
+.wave-divider.wave-to-soft {
+  background-color: var(--blue-50);
+}
+
+.photo-teaser.photo-teaser-bottom {
+  border-top: none;
+  border-bottom: none;
+}
