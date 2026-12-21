@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography | Photos by Dan</title>
+  <meta name="description" content="Photos by Dan — event photography, personal portraits, evocative portraiture, and visual storytelling by Daniel Pakkala.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="photos-theme">
+  <header class="photos-header">
+    <div class="container photos-header-inner">
+      <div class="photos-brand-group">
+        <a class="photos-badge" href="#top" aria-label="Photos by Dan">
+          <span>Photos</span>
+          Bydan
+        </a>
+        <a class="photos-back-link" href="index.html">&larr; Engineering Site</a>
+      </div>
+      <nav class="photos-nav" aria-label="Photography navigation">
+        <a class="active" href="#portfolio">Portfolio</a>
+        <a href="#events">Events</a>
+        <a href="#portraits">Portraits</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-open aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a class="photos-badge" href="#top">
+        <span>Photos</span>
+        Bydan
+      </a>
+      <button type="button" class="drawer-close" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile photography navigation">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#events">Events</a>
+      <a href="#portraits">Portraits</a>
+      <a href="#emotion">Evocative Portraiture</a>
+      <a href="#storytelling">Visual Narratives</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+      <a class="drawer-cta" href="index.html">&larr; Engineering Site</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- Full-bleed Harbor Hero (matching photosbydan Welcome) -->
+    <section class="photos-hero">
+      <img class="photos-hero-bg" src="assets/photos/harbor-dusk.jpg" alt="New England harbor at golden hour, photographed by Daniel Pakkala">
+      <div class="photos-hero-overlay">
+        <div class="photos-hero-badge">
+          <span>Photos</span>
+          Bydan
+        </div>
+        <div class="photos-hero-actions">
+          <a class="photos-pill-btn" href="#portfolio">Explore My Portfolio</a>
+          <a class="photos-pill-btn ghost" href="#about">About Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio 2x2 Asymmetric Collage -->
+    <section class="photos-section" id="portfolio">
+      <div class="container">
+        <div class="photos-section-top">
+          <div>
+            <h1 class="photos-heading">Portfolio</h1>
+            <p class="photos-sub">Four collections capturing live events, personal character, atmosphere, and broader visual stories. Click any photo below to view it full size.</p>
+          </div>
+          <div class="photos-top-oval">
+            <img src="assets/photos/daniel-camera.jpg" alt="Daniel Pakkala crouching outdoors holding his Sony camera">
+          </div>
+        </div>
+
+        <div class="collage-grid">
+          <a class="collage-card" href="#events">
+            <img src="assets/photos/stage-vocalist.jpg" alt="Moments That Matter: Event Photography">
+            <div class="collage-card-label">
+              <span>Collection 01</span>
+              <strong>Moments That Matter: Event Photography</strong>
+            </div>
+          </a>
+          <a class="collage-card wide" href="#portraits">
+            <img src="assets/photos/portrait-camera-smile.jpg" alt="Capturing Character: Personal Portraits">
+            <div class="collage-card-label">
+              <span>Collection 02</span>
+              <strong>Capturing Character: Personal Portraits</strong>
+            </div>
+          </a>
+          <a class="collage-card wide" href="#emotion">
+            <img src="assets/photos/emotion-cafe-menu.jpg" alt="The Essence of Emotion: Evocative Portraiture">
+            <div class="collage-card-label">
+              <span>Collection 03</span>
+              <strong>The Essence of Emotion: Evocative Portraiture</strong>
+            </div>
+          </a>
+          <a class="collage-card" href="#storytelling">
+            <img src="assets/photos/bridge-falls.jpg" alt="Storytelling Through Lenses: Broader Visual Narratives">
+            <div class="collage-card-label">
+              <span>Collection 04</span>
+              <strong>Storytelling Through Lenses: Broader Visual Narratives</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection 1: Moments That Matter -->
+    <section class="collection-band alt" id="events">
+      <div class="container">
+        <div class="collection-header">
+          <h2 class="collection-title">Moments That Matter: Event Photography</h2>
+          <p class="collection-desc">A collection of images from various events, focusing on capturing candid moments and the overall atmosphere all in fast-paced environments.</p>
+        </div>
+        <div class="collection-grid">
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stage-vocalist.jpg" data-caption="Moments That Matter — Live stage vocalist">
+              <img src="assets/photos/stage-vocalist.jpg" alt="Live vocalist performing on stage" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stage-green.jpg" data-caption="Moments That Matter — Singer in green stage lighting">
+              <img src="assets/photos/stage-green.jpg" alt="Performer singing in atmospheric green stage smoke" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stage-concert.jpg" data-caption="Moments That Matter — Live concert performance">
+              <img src="assets/photos/stage-concert.jpg" alt="Live concert musician on stage" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stage-red.jpg" data-caption="Moments That Matter — Red-lit stage ensemble">
+              <img src="assets/photos/stage-red.jpg" alt="Group performance under red stage lighting" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stage-spotlight.jpg" data-caption="Moments That Matter — Dramatic theater spotlight">
+              <img src="assets/photos/stage-spotlight.jpg" alt="Actor illuminated by a single theater spotlight" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/event-stage-blue.jpg" data-caption="Moments That Matter — Stage moment under blue lighting">
+              <img src="assets/photos/event-stage-blue.jpg" alt="Performers on stage under blue lights" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/event-green-trio.jpg" data-caption="Moments That Matter — Trio onstage">
+              <img src="assets/photos/event-green-trio.jpg" alt="Three performers posing onstage" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/event-speaker.jpg" data-caption="Moments That Matter — Speaker addressing live audience">
+              <img src="assets/photos/event-speaker.jpg" alt="Speaker presenting to an audience" loading="lazy">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection 2: Capturing Character -->
+    <section class="collection-band" id="portraits">
+      <div class="container">
+        <div class="collection-header">
+          <h2 class="collection-title">Capturing Character: Personal Portraits</h2>
+          <p class="collection-desc">Showcases a range of portrait photography, highlighting individual personalities and their authentic expressions.</p>
+        </div>
+        <div class="collection-grid">
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-camera-smile.jpg" data-caption="Capturing Character — Outdoor portrait with camera">
+              <img src="assets/photos/portrait-camera-smile.jpg" alt="Smiling woman outdoors holding a camera" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-campus-gold.jpg" data-caption="Capturing Character — Golden hour portrait">
+              <img src="assets/photos/portrait-campus-gold.jpg" alt="Portrait in warm golden hour sunlight" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-friends-lake.jpg" data-caption="Capturing Character — Friends by the water">
+              <img src="assets/photos/portrait-friends-lake.jpg" alt="Two friends hugging beside a lake" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/moto-lake.jpg" data-caption="Capturing Character — Rider overlooking lake">
+              <img src="assets/photos/moto-lake.jpg" alt="Motorcycle rider in helmet seated by lake and mountains" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-grand-central.jpg" data-caption="Capturing Character — Beneath terminal arches">
+              <img src="assets/photos/portrait-grand-central.jpg" alt="Portrait beneath grand arched terminal windows" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-lakeside.jpg" data-caption="Capturing Character — Lakeside portrait">
+              <img src="assets/photos/portrait-lakeside.jpg" alt="Candid outdoor lakeside portrait" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/portrait-falls.jpg" data-caption="Capturing Character — Portrait at the falls">
+              <img src="assets/photos/portrait-falls.jpg" alt="Outdoor portrait in front of waterfalls" loading="lazy">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection 3: The Essence of Emotion -->
+    <section class="collection-band alt" id="emotion">
+      <div class="container">
+        <div class="collection-header">
+          <h2 class="collection-title">The Essence of Emotion: Evocative Portraiture</h2>
+          <p class="collection-desc">A focused collection of portraits designed to capture not only the person, but what the background makes you feel as it plays into the whole image.</p>
+        </div>
+        <div class="collection-grid three">
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-red-wall.jpg" data-caption="The Essence of Emotion — Portrait against red wall">
+              <img src="assets/photos/emotion-red-wall.jpg" alt="Smiling young man seated in dramatic light against a red wall" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-cafe-menu.jpg" data-caption="The Essence of Emotion — Quiet moment at a cafe">
+              <img src="assets/photos/emotion-cafe-menu.jpg" alt="Candid portrait reading a menu in soft cafe light" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-warm-smile.jpg" data-caption="The Essence of Emotion — Warm window light">
+              <img src="assets/photos/emotion-warm-smile.jpg" alt="Warm natural-light indoor portrait" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-park-path.jpg" data-caption="The Essence of Emotion — Through the trees">
+              <img src="assets/photos/emotion-park-path.jpg" alt="Environmental portrait walking toward city skyline through park trees" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-pond-dusk.jpg" data-caption="The Essence of Emotion — Dusk by the pond">
+              <img src="assets/photos/emotion-pond-dusk.jpg" alt="Evening portrait beside a quiet pond" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/emotion-sunlight.jpg" data-caption="The Essence of Emotion — Afternoon sunlight">
+              <img src="assets/photos/emotion-sunlight.jpg" alt="Candid portrait looking up into afternoon sun" loading="lazy">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection 4: Storytelling Through Lenses -->
+    <section class="collection-band" id="storytelling">
+      <div class="container">
+        <div class="collection-header">
+          <h2 class="collection-title">Storytelling Through Lenses: Broader Visual Narratives</h2>
+          <p class="collection-desc">Presents a selection of images that tell a much larger story. This showcases composition and creativity to provide depth to photographs.</p>
+        </div>
+        <div class="collection-grid">
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/bridge-falls.jpg" data-caption="Storytelling Through Lenses — Steel arch bridge above waterfall">
+              <img src="assets/photos/bridge-falls.jpg" alt="Steel arch bridge spanning a waterfall" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/falls-cascade.jpg" data-caption="Storytelling Through Lenses — Waterfall cascade">
+              <img src="assets/photos/falls-cascade.jpg" alt="Rushing waterfall cascade close-up" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/harbor-dusk.jpg" data-caption="Storytelling Through Lenses — Harbor at golden hour">
+              <img src="assets/photos/harbor-dusk.jpg" alt="Fishing boats and red harbor shack at dusk" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/city-overpass.jpg" data-caption="Storytelling Through Lenses — Steel overpass above city street">
+              <img src="assets/photos/city-overpass.jpg" alt="Elevated steel bridge spanning city avenue" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/city-night.jpg" data-caption="Storytelling Through Lenses — City lights at night">
+              <img src="assets/photos/city-night.jpg" alt="Nighttime city street illuminated by billboards and traffic" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/skate-air.jpg" data-caption="Storytelling Through Lenses — Skateboarder mid-air">
+              <img src="assets/photos/skate-air.jpg" alt="Skateboarder frozen mid-air in urban plaza" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stone-mill.jpg" data-caption="Storytelling Through Lenses — Stone tower and waterwheel">
+              <img src="assets/photos/stone-mill.jpg" alt="Historic stone tower with wooden waterwheel" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/stone-estate.jpg" data-caption="Storytelling Through Lenses — Stone architecture in summer">
+              <img src="assets/photos/stone-estate.jpg" alt="Ivy-covered stone estate framed by green trees" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/rocky-coast.jpg" data-caption="Storytelling Through Lenses — Rocky New England coastline">
+              <img src="assets/photos/rocky-coast.jpg" alt="Rocky ocean shoreline under clear blue sky" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/sunset-trail.jpg" data-caption="Storytelling Through Lenses — Sunset trail">
+              <img src="assets/photos/sunset-trail.jpg" alt="Golden sunset over a quiet wooded trail" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/window-shadows.jpg" data-caption="Storytelling Through Lenses — Window light and shadows">
+              <img src="assets/photos/window-shadows.jpg" alt="Sunlight casting window patterns onto a wooden table" loading="lazy">
+            </button>
+          </figure>
+          <figure class="photo-tile">
+            <button type="button" data-lightbox="assets/photos/story-fountain.jpg" data-caption="Storytelling Through Lenses — Park fountain and trees">
+              <img src="assets/photos/story-fountain.jpg" alt="Park sculpture with fountain spraying in background" loading="lazy">
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me (Floating card + 3 oval portraits, matching photosbydan /about) -->
+    <section class="photos-about" id="about">
+      <div class="container">
+        <div class="about-split">
+          <figure class="about-portrait">
+            <img src="assets/hero-portrait.jpg" alt="Daniel Pakkala smiling outdoors with his Sony camera strap">
+          </figure>
+          <div class="about-card">
+            <h2>ABOUT ME</h2>
+            <p>I'm Daniel Pakkala! I'm passionate about capturing moments. My journey in photography began as a hobby, and since then, it has evolved into a commitment to provide high-quality portraits, dynamic event photography, and unique visuals for small businesses, all of which both you and I can be proud of! I love being able to tell a story with an image, and that's why I incorporate a wide perspective and a characteristic background into my photos as much as possible. My goal is to make the people in front of the lens feel natural, and through that, we will create art without all of the anxiety.</p>
+          </div>
+        </div>
+
+        <div class="about-ovals">
+          <figure class="oval-frame">
+            <img src="assets/photos/daniel-camera.jpg" alt="Daniel Pakkala taking a photo with his camera" loading="lazy">
+          </figure>
+          <figure class="oval-frame">
+            <img src="assets/photos/daniel-waterfall.jpg" alt="Daniel Pakkala standing in front of a waterfall and bridge" loading="lazy">
+          </figure>
+          <figure class="oval-frame">
+            <img src="assets/photos/daniel-foliage.jpg" alt="Daniel Pakkala outdoors holding his camera" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography Contact Band -->
+    <section id="contact">
+      <div class="photos-contact-top">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Let me know what you need! I have many talents, but photography help is probably why you're here.</p>
+        </div>
+      </div>
+      <div class="photos-contact-band">
+        <div class="container">
+          <h3>Let's Chat</h3>
+          <div class="photos-contact-cols">
+            <div class="photos-contact-col">
+              <strong>Email</strong>
+              <a href="mailto:danielpakkala15@gmail.com">DanielPakkala15@gmail.com</a>
+            </div>
+            <div class="photos-contact-col">
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/danpakkala/" target="_blank" rel="noopener noreferrer">@danpakkala</a>
+            </div>
+            <div class="photos-contact-col">
+              <strong>LinkedIn</strong>
+              <a href="https://www.linkedin.com/in/daniel-pakkala-071b14408/" target="_blank" rel="noopener noreferrer">Daniel-Pakkala</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="photos-footer">
+    <div class="container">
+      <p>&copy; 2026 by Daniel Pakkala. All rights reserved.</p>
+      <p><a href="index.html">Back to Engineering Portfolio</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Mechanical Engineering Website</title>
+  <meta name="description" content="Updated Mechanical Engineering resume for Daniel Pakkala, Gordon College. Contact information redacted for public privacy.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="portfolio.html">Portfolio Page</a>
+        <a class="nav-link" href="photography.html">Photography</a>
+        <a class="nav-cta" href="contact.html">Let's Connect</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-open aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <button type="button" class="drawer-close" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="portfolio.html">Portfolio Page</a>
+      <a href="photography.html">Photography</a>
+      <a class="drawer-cta" href="contact.html">Let's Connect</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <a class="breadcrumb" href="portfolio.html">&larr; Back to My Work</a>
+        <p class="project-meta">Project type: Portfolio</p>
+        <h1 class="page-title">Portfolio</h1>
+      </div>
+    </section>
+
+    <section class="project-content">
+      <div class="container">
+        <div class="resume-toolbar">
+          <p class="privacy-note">Phone and school email are redacted on this public copy. Reach out via the <a href="contact.html"><strong>Contact page</strong></a> for full details.</p>
+          <button type="button" class="btn-outline" onclick="window.print()">Print Resume</button>
+        </div>
+
+        <article class="resume-paper" aria-label="Daniel Pakkala Resume">
+          <header class="resume-header">
+            <h2>Daniel Pakkala</h2>
+            <p class="resume-contact-line">
+              <span>Wenham, MA</span>
+              <span class="resume-sep" aria-hidden="true">|</span>
+              <span class="redacted-blur" aria-label="Phone number redacted for privacy">000-000-0000</span>
+              <span class="resume-sep" aria-hidden="true">|</span>
+              <span class="redacted-blur" aria-label="Email address redacted for privacy">redacted@example.edu</span>
+            </p>
+            <p class="resume-portfolio-line">
+              <strong>Project Portfolio:</strong> <a href="portfolio.html">DanielPakkala.com/portfolio</a>
+            </p>
+          </header>
+
+          <section class="resume-section">
+            <h3 class="resume-section-title">Summary</h3>
+            <p>Junior Mechanical Engineering student at Gordon College with over three years of hands-on experience across shop management, mechanical diagnostics, carbon composite fabrication, and quality control. Proficient in SolidWorks, Autodesk Fusion, Python, and MATLAB.</p>
+          </section>
+
+          <section class="resume-section">
+            <h3 class="resume-section-title">Education</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-top">
+                <span class="resume-entry-role">Bachelor of Science in Mechanical Engineering</span>
+                <span class="resume-entry-date">Expected 2028</span>
+              </div>
+              <div class="resume-entry-org">Gordon College, Wenham, MA</div>
+            </div>
+          </section>
+
+          <section class="resume-section">
+            <h3 class="resume-section-title">Experience</h3>
+
+            <div class="resume-entry">
+              <div class="resume-entry-top">
+                <span class="resume-entry-role">Engineering Job Simulation</span>
+                <span class="resume-entry-date">2026</span>
+              </div>
+              <div class="resume-entry-org">British Airways</div>
+              <ul class="resume-list">
+                <li>Analyzed A320 fault logs and technical schematics to escalate a critical defect and draft a work request following Aircraft Maintenance Manual (AMM) guidelines.</li>
+                <li>Forecasted material demand across a maintenance cycle, flagged at-risk components, and proposed mitigation plans based on lead time and sustainability.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry-top">
+                <span class="resume-entry-role">Fabrication Intern</span>
+                <span class="resume-entry-date">2025 &ndash; 2026</span>
+              </div>
+              <div class="resume-entry-org">Parlee Bicycles Composites</div>
+              <ul class="resume-list">
+                <li>Led quality control inspections for carbon fiber bicycle frames to verify adherence to dimensional tolerances.</li>
+                <li>Fabricated carbon composite frame parts and performed composite layup work.</li>
+                <li>Prepared carbon frames for painting and finishing to meet production quality standards.</li>
+                <li>Assembled complete display bicycles for the company website.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry-top">
+                <span class="resume-entry-role">Service Manager and Technician</span>
+                <span class="resume-entry-date">2023 &ndash; 2025</span>
+              </div>
+              <div class="resume-entry-org">Landry's Bicycles</div>
+              <ul class="resume-list">
+                <li>Supervised experienced technicians and maintained quality standards and turnaround times during peak seasons.</li>
+                <li>Managed customer expectations, B2B accounts, and vendor warranty claims for the service department.</li>
+                <li>Diagnosed and resolved mechanical service issues while building deep technical knowledge across the bicycle industry.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-section">
+            <h3 class="resume-section-title">Skills</h3>
+            <ul class="resume-skills-list">
+              <li><strong>CAD &amp; Manufacturing:</strong> SolidWorks, Autodesk Fusion (Fusion 360), Additive Manufacturing (3D Printing), Carbon Composite Layup, Quality Control</li>
+              <li><strong>Programming &amp; Tools:</strong> Python, MATLAB, HTML, LaTeX, XML</li>
+              <li><strong>Technical &amp; Operations:</strong> Technical Problem-Solving, Electronics Diagnostics, Technical Schematics, Fault Log Analysis, Vendor Warranty Management, Team Management</li>
+            </ul>
+          </section>
+
+          <section class="resume-section">
+            <h3 class="resume-section-title">Leadership &amp; Honors</h3>
+            <ul class="resume-skills-list">
+              <li><strong>McNatt Scholarship</strong>, Gordon College (Academic Scholarship Award)</li>
+              <li><strong>Eagle Scout</strong>, Boy Scouts of America</li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="project-nav" aria-label="Project pagination">
+        <span class="spacer"></span>
+        <a href="latex.html">Next: LaTeX &rarr;</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="DanielPakkala.com Home">
+          <img class="footer-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+        </a>
+        <p class="footer-copy">&copy; 2026 by Daniel Pakkala. All rights reserved.</p>
+      </div>
+      <div class="social-links" aria-label="Social media">
+        <a href="https://www.facebook.com/daniel.pakkala.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/danpakkala/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/Daniel87622715" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/daniel-pakkala-071b14408/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

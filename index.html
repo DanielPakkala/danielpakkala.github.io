@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mechanical Engineering Website</title>
+  <meta name="description" content="Daniel Pakkala — Mechanical Engineering student at Gordon College. Portfolio, projects, resume, and photography.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="portfolio.html">Portfolio Page</a>
+        <a class="nav-link" href="photography.html">Photography</a>
+        <a class="nav-cta" href="contact.html">Let's Connect</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-open aria-label="Open menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a class="brand-link" href="index.html" aria-label="DanielPakkala.com Home">
+        <img class="brand-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+      </a>
+      <button type="button" class="drawer-close" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio Page</a>
+      <a href="photography.html">Photography</a>
+      <a class="drawer-cta" href="contact.html">Let's Connect</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-name">Daniel Pakkala</h1>
+          <p class="hero-intro">I'm Daniel, an aspiring engineer. Here are my goals and aspirations. Beyond personal growth, I want to provide a glimpse of the unique value and skills I can offer your organization.</p>
+          <div class="hero-actions">
+            <a class="btn-outline" href="portfolio.html">
+              Portfolio and Projects
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-tools-frame">
+            <img src="assets/hero-tools.jpg" alt="Digital caliper and drafting pencil resting on a mechanical engineering blueprint">
+          </div>
+          <div class="hero-portrait-frame">
+            <img src="assets/hero-portrait.jpg" alt="Portrait of Daniel Pakkala outdoors">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission-section">
+      <div class="container mission-grid">
+        <div>
+          <p class="eyebrow">Engineering Approach</p>
+          <h2 class="mission-heading">Mission:</h2>
+          <p class="mission-text">I aim to bridge the gap between rapid turnarounds, high quality, and ethical standards essential for enduring innovations and partnerships. My background as a bike shop service manager proved that I excel in high-pressure settings. Managing intake while balancing various responsibilities was intense, yet it taught me to deliver principled, premium work with incredible speed and efficiency. I am now ready to apply this dedicated technical approach to engineering.</p>
+        </div>
+        <figure class="mission-photo-frame">
+          <img src="assets/photos/bridge-falls.jpg" alt="Steel arch bridge spanning a waterfall, photographed by Daniel Pakkala">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Photography Teaser -->
+    <section class="photo-teaser">
+      <div class="container photo-teaser-grid">
+        <div>
+          <p class="eyebrow">Behind the Lens</p>
+          <h2 class="photo-teaser-title">Wondering what else I do? &#128247;</h2>
+          <p class="photo-teaser-text">When I'm not working on CAD models, bike builds, or coursework, you can usually find me out with my Sony camera capturing landscapes, live events, and everyday moments.</p>
+          <a class="btn-solid" href="photography.html">
+            Explore Photography
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+        <div class="photo-teaser-mosaic">
+          <a class="mosaic-card featured" href="photography.html" aria-label="View photography portfolio">
+            <img src="assets/photos/daniel-camera.jpg" alt="Daniel Pakkala holding his camera">
+          </a>
+          <a class="mosaic-card" href="photography.html" aria-label="View landscape photography">
+            <img src="assets/photos/falls-cascade.jpg" alt="Waterfall cascade photography by Daniel Pakkala">
+          </a>
+          <a class="mosaic-card" href="photography.html" aria-label="View action photography">
+            <img src="assets/photos/skate-air.jpg" alt="Skateboarder mid-air captured by Daniel Pakkala">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geometric Engineering CTA -->
+    <section class="cta-band">
+      <svg class="cta-band-rings" viewBox="0 0 400 400" fill="none" stroke="#FFFFFF" stroke-width="1.2" aria-hidden="true">
+        <circle cx="200" cy="200" r="60"/>
+        <circle cx="200" cy="200" r="105" stroke-dasharray="6 8"/>
+        <circle cx="200" cy="200" r="150"/>
+        <circle cx="200" cy="200" r="190" stroke-dasharray="12 10"/>
+        <line x1="0" y1="200" x2="400" y2="200"/>
+        <line x1="200" y1="0" x2="200" y2="400"/>
+      </svg>
+      <svg class="cta-band-rings left" viewBox="0 0 400 400" fill="none" stroke="#FFFFFF" stroke-width="1.2" aria-hidden="true">
+        <circle cx="200" cy="200" r="80" stroke-dasharray="8 8"/>
+        <circle cx="200" cy="200" r="140"/>
+        <circle cx="200" cy="200" r="190" stroke-dasharray="4 10"/>
+      </svg>
+      <div class="container cta-band-inner">
+        <p class="cta-kicker">Let's Build Something</p>
+        <h2 class="cta-heading">Interested in working together?</h2>
+        <a class="cta-pill" href="contact.html">
+          Start a Conversation
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Layered Wave Divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L1440,26 C1220,76 980,8 720,42 C460,76 220,18 0,58 Z" fill="#001B44"/>
+        <path d="M0,58 C220,18 460,76 720,42 C980,8 1220,76 1440,26 L1440,56 C1200,98 960,36 720,68 C480,100 240,42 0,80 Z" fill="#486581" opacity="0.55"/>
+        <path d="M0,80 C240,42 480,100 720,68 C960,36 1200,98 1440,56 L1440,78 C1180,112 940,62 720,90 C500,118 240,64 0,98 Z" fill="#9FB3C8" opacity="0.55"/>
+      </svg>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="DanielPakkala.com Home">
+          <img class="footer-logo" src="assets/logo.svg" alt="DanielPakkala.com">
+        </a>
+        <p class="footer-copy">&copy; 2026 by Daniel Pakkala. All rights reserved.</p>
+      </div>
+      <div class="social-links" aria-label="Social media">
+        <a href="https://www.facebook.com/daniel.pakkala.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/danpakkala/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/Daniel87622715" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/daniel-pakkala-071b14408/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
