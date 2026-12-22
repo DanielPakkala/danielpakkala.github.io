@@ -1579,6 +1579,7 @@ body.photos-theme {
   background-color: #f1f1f1;
   color: #4a4949;
   font-family: 'Raleway', 'Inter', sans-serif;
+  font-variant-numeric: lining-nums;
 }
 
 .photos-header {
@@ -2735,6 +2736,7 @@ body.photos-splash-body {
   margin: 0;
   background-color: #1f2428;
   font-family: 'Raleway', 'Inter', sans-serif;
+  font-variant-numeric: lining-nums;
 }
 
 .photos-splash {
@@ -2891,9 +2893,12 @@ body.photos-splash-body {
   transform: translateX(-50%);
   z-index: 2;
   margin: 0;
+  font-family: 'Raleway', 'Inter', sans-serif;
   font-size: 0.8rem;
+  font-weight: 500;
+  font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.74);
+  color: rgba(255, 255, 255, 0.82);
   white-space: nowrap;
 }
 
